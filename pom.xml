@@ -3,11 +3,11 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>indie.dev.avishek</groupId>
-    <artifactId>java-parent-project</artifactId>
-    <version>1.0.1</version>
+    <artifactId>java-super-pom</artifactId>
+    <version>1.0.0</version>
     <packaging>pom</packaging>
-    <name>java-parent-project</name>
-    <description>Parent project for all my Java projects.</description>
+    <name>java-super-pom</name>
+    <description>My own super POM for all my Java projects.</description>
     <url>https://codeberg.org/avishek3/java-parent-project</url>
 
     <licenses>
