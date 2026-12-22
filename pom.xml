@@ -7,8 +7,8 @@
     <version>1.0.2</version>
     <packaging>pom</packaging>
     <name>java-super-pom</name>
-    <description>My own super POM for all my Java projects.</description>
-    <url>https://codeberg.org/avishek3/java-parent-project</url>
+    <description>My own super POM for Java projects.</description>
+    <url>https://github.com/sophie793/java-super-pom</url>
 
     <licenses>
         <license>
